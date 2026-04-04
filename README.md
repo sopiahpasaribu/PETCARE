@@ -1,5 +1,5 @@
  🐾 PetCare
-PetCare adalah aplikasi layanan perawatan hewan peliharaan yang memungkinkan pengguna untuk melakukan booking layanan secara mudah, termasuk fitur **Booking Sekarang, Bayar Nanti**. Aplikasi ini memiliki dua jenis pengguna: **User** dan **Admin**.
+PetCare adalah aplikasi layanan perawatan hewan peliharaan yang memungkinkan pengguna untuk melakukan booking layanan secara mudah, termasuk fitur **Booking Sekarang**. Aplikasi ini memiliki dua jenis pengguna: **User** dan **Admin**.
 
  ✨ Fitur
 
